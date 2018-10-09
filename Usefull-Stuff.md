@@ -24,6 +24,8 @@ Debug - used for devs to test a crash
 
 SS - Switchs the State (Very Easy to crash the system with this one)
 
+Ver - prints the version
+
 }
 
 States {
