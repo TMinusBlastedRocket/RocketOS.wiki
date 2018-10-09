@@ -12,7 +12,7 @@ Reset - Resets the system
 
 RIO - Reads a I/O Bus (Needs I/O chip to work)
 
-WIO - Sends Data on a I/O bus (Needs I/O chip to work
+WIO - Sends Data on a I/O bus (Needs I/O chip to work)
 
 MP3 - (needs streamcore) will play a mp3 on the internet
 
