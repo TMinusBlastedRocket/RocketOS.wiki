@@ -24,6 +24,7 @@ Debug - used for devs to test a crash
 
 SS - Switchs the State (Very Easy to crash the system with this one)
 }
+
 States {
 
 LoadGUI - Loads The GUI
