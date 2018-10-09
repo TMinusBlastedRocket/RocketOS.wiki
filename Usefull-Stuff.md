@@ -1,3 +1,4 @@
+Commands {
 setfg - sets the foreground color
 
 setbg - sets the background color
@@ -21,3 +22,11 @@ Calc - Calculator
 Debug - used for devs to test a crash
 
 SS - Switchs the State (Very Easy to crash the system with this one)
+}
+States {
+LoadGUI - Loads The GUI
+
+GUI - The GUI
+
+Shell - Command Line (Default State)
+}
